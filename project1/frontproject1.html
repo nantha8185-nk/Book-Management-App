@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for proper character encoding and responsiveness -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ChapterSkies - A professional book library application">
+    <meta name="keywords" content="books, library, reading">
+    <meta name="author" content="ChapterSkies Team">
+    
+    <title>ChapterSkies - Book Library</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h1>ChapterSkies</h1>
+    </nav>
+    
+    <!-- Main Content Container -->
+    <main class="container">
+        <!-- Sample Book Card -->
+        <article class="book-card">
+            <h2 class="book-title">The Last Leaf of Hope</h2>
+            <h5 class="book-author">Report</h5>
+            <p class="book-description">Once upon a time, in a quiet little town surrounded by endless fields, there stood an ancient oak tree at the heart of the village. It was said to be magical, with leaves that shimmered like gold under the sun. The tree was a symbol of resilience for the villagers during tough times.
+
+                One winter, an unusually harsh storm struck the town, threatening its survival....</p>
+            <button class="delete-btn" onclick="deleteBook(event)">Delete</button>
+        </article>
+    </main>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+    
+    <!-- Add Book Modal -->
+    <div class="modal-box" id="modal-box">
+        <h2>Add New Book</h2>
+        <form id="book-form">
+            <input type="text" placeholder="Book Title" id="book-title-input" required>
+            <input type="text" placeholder="Book Author" id="book-author-input" required>
+            <textarea placeholder="Short Description" id="book-description-input" required></textarea>
+            <div class="modal-buttons">
+                <button type="submit" id="add-book-btn" class="btn-primary">ADD</button>
+                <button type="button" id="cancel-btn" class="btn-secondary">Cancel</button>
+            </div>
+        </form>
+    </div>
+    
+    <!-- Floating Action Button -->
+    <button class="fab-button" id="add-popup-button" title="Add a new book">+</button>
+    
+    <!-- Scripts -->
+    <script src="function.js"></script>
+</body>
+</html>
